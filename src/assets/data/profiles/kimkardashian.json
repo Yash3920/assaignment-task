@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "18428658",
+            "username": "kimkardashian",
+            "url": "https://www.instagram.com/kimkardashian/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDat1QLGClxLKQGAKLBUyw%2BxRSPTS3zhap5xFqJy%2FGpuCFqAvcAlg3BJe7FqSsSJAH1qAu%2Bu%2BgK8ZXpRpOIeWaKjWwq5%2BhsabX0Nc9aXCBbcsw%3D%3D",
+            "fullname": "Kim Kardashian",
+            "description": "Official instagram account of Kim Kardashian. Check out my latest content and posts here! Contact: contact@kimkardashian.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 512,
+            "avg_likes": 1778964,
+            "avg_comments": 93630,
+            "avg_reels_plays": 14980752,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 360086956,
+            "engagements": 1872594,
+            "engagement_rate": 0.005200393873750872,
+            "avg_views": 0
+        }
+    }
+}

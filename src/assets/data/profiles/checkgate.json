@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "youtube",
+            "user_id": "UCbCmjCuTUZos6Inko4u57UQ",
+            "username": "checkgate",
+            "url": "https://www.youtube.com/channel/UCbCmjCuTUZos6Inko4u57UQ",
+            "picture": "https://yt3.googleusercontent.com/ytc/AIdro_mR-I4TDlJI7Rc2jwF0cZf6uMnzDpkRggMK4zGOi4eOndY=s480-c-k-c0x00ffffff-no-rj",
+            "fullname": "Cocomelon - Nursery Rhymes",
+            "description": "Official youtube account of Cocomelon - Nursery Rhymes. Check out my latest content and posts here! Contact: contact@checkgate.com",
+            "is_verified": false,
+            "is_business": false,
+            "posts_count": 195,
+            "avg_likes": 118697,
+            "avg_comments": 6247,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 184000000,
+            "engagements": 124944,
+            "engagement_rate": 0.0006790434782608695,
+            "avg_views": 8662494
+        }
+    }
+}

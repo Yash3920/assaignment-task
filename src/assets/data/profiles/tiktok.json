@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "tiktok",
+            "user_id": "107955",
+            "username": "tiktok",
+            "url": "https://www.tiktok.com/share/user/107955",
+            "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJiF%2BceFGsClPJZBiCwsOoAR%2Fz%2BgLvzqZ8cSTvbaxRbWtrIIxnSf1wZatdDLC23nhDN",
+            "fullname": "TikTok",
+            "description": "Official tiktok account of TikTok. Check out my latest content and posts here! Contact: contact@tiktok.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 320,
+            "avg_likes": 39673,
+            "avg_comments": 2088,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 82200000,
+            "engagements": 41761,
+            "engagement_rate": 0.0005080413625304137,
+            "avg_views": 3475620
+        }
+    }
+}

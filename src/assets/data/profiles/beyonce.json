@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "247944034",
+            "username": "beyonce",
+            "url": "https://www.instagram.com/beyonce/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDathq8InmpwK5fXf5yRd0lvnV6kXMg9T8WDFXsLWVUxb418ESqW6JyZQq5hGjpxWrSZPGEl6oWqla4%2FlCc7YrEVWwq5%2BhsabX0Nc9aXCBbcsw%3D%3D",
+            "fullname": "Beyoncé",
+            "description": "Official instagram account of Beyoncé. Check out my latest content and posts here! Contact: contact@beyonce.com",
+            "is_verified": true,
+            "is_business": false,
+            "posts_count": 61,
+            "avg_likes": 1867375,
+            "avg_comments": 98283,
+            "avg_reels_plays": 15725264,
+            "gender": "FEMALE",
+            "age_group": "25-34",
+            "followers": 314791999,
+            "engagements": 1965658,
+            "engagement_rate": 0.006244307371992641,
+            "avg_views": 0
+        }
+    }
+}

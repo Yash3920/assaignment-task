@@ -1,0 +1,26 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "youtube",
+            "user_id": "UCvlE5gTbOvjiolFlEm-c_Ow",
+            "username": "VladandNiki",
+            "url": "https://www.youtube.com/channel/UCvlE5gTbOvjiolFlEm-c_Ow",
+            "picture": "https://yt3.googleusercontent.com/RlnpUc0SBCmYvseTqUqAfYeyHw0nHcmqQIVS0vMcTKpk3gQAY0ZZY1JpUxxjLPAYROhDYKub=s480-c-k-c0x00ffffff-no-rj",
+            "fullname": "Vlad and Niki",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 199,
+            "avg_likes": 32567,
+            "avg_comments": 1714,
+            "avg_reels_plays": 0,
+            "gender": "FEMALE",
+            "age_group": "25-34",
+            "followers": 126000000,
+            "engagements": 34281,
+            "engagement_rate": 0.0002720714285714286,
+            "avg_views": 5241063
+        }
+    }
+}

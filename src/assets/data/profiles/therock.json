@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "232192182",
+            "username": "therock",
+            "url": "https://www.instagram.com/therock/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDbrEEwrWumIvR20xZeZXa0LDeIrcniqZeG9S%2F1a5s2Rx3FZdXrWpY%2BmSBJp1l%2FmBGon3rcHA4EfuatZqMhVBzAT",
+            "fullname": "Dwayne Johnson",
+            "description": "Official instagram account of Dwayne Johnson. Check out my latest content and posts here! Contact: contact@therock.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 522,
+            "avg_likes": 542164,
+            "avg_comments": 28535,
+            "avg_reels_plays": 4565592,
+            "gender": "FEMALE",
+            "age_group": "25-34",
+            "followers": 395083239,
+            "engagements": 570699,
+            "engagement_rate": 0.0014445031924019435,
+            "avg_views": 0
+        }
+    }
+}

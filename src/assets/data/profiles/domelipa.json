@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "tiktok",
+            "user_id": "131039763028930560",
+            "username": "domelipa",
+            "url": "https://www.tiktok.com/share/user/131039763028930560",
+            "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaA0lwJ%2B7AvoxtJKlEuzU8RZC78ehYBtaTYOSfFVCKJi7S%2F2W8838Qu7nciOi%2F6HV%2FoeMK6L4nArl0Jkfv4a6ro1LwGcKUgb24Y6EQlZIKnwS%2FGfIvCb4BWfDz3VLG%2Fwfg%3D%3D",
+            "fullname": "domelipa",
+            "description": "Official tiktok account of domelipa. Check out my latest content and posts here! Contact: contact@domelipa.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 155,
+            "avg_likes": 959862,
+            "avg_comments": 50519,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 75900000,
+            "engagements": 1010381,
+            "engagement_rate": 0.013312002635046113,
+            "avg_views": 8452727
+        }
+    }
+}

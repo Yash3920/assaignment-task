@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "tiktok",
+            "user_id": "68616495085350913",
+            "username": "zachking",
+            "url": "https://www.tiktok.com/share/user/68616495085350913",
+            "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QaD1Z6ujEs9fS8Aa10L%2B0D9PSnwGULyUDZKTdiD0Vp6pxpbk%2FPQaHD7NTqKqI9CLXuu%2BsK4zB%2F0d3EUPh5epJtxGt05XyJ7Bx5UZKkv9WCBkQV8ZLS2lamc1JGozAZlmzQ%3D%3D",
+            "fullname": "Zach King",
+            "description": "Official tiktok account of Zach King. Check out my latest content and posts here! Contact: contact@zachking.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 49,
+            "avg_likes": 341354,
+            "avg_comments": 17966,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 82200000,
+            "engagements": 359320,
+            "engagement_rate": 0.0043712895377128955,
+            "avg_views": 8180000
+        }
+    }
+}

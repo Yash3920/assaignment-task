@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "427553890",
+            "username": "leomessi",
+            "url": "https://www.instagram.com/leomessi/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDZ%2Fuc3eREMYRmlucP5lauWcv6msIdJyXoX4InVT7yxdOsz4KE9uiowYNvq28rF0o9UXettqidCaKTJ5EaTYrNIbrOPQt%2BBH8xfdE2dL1avFgg%3D%3D",
+            "fullname": "Leo Messi",
+            "description": "Official instagram account of Leo Messi. Check out my latest content and posts here! Contact: contact@leomessi.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 444,
+            "avg_likes": 3289029,
+            "avg_comments": 173107,
+            "avg_reels_plays": 27697088,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 504251028,
+            "engagements": 3462136,
+            "engagement_rate": 0.00686589775281529,
+            "avg_views": 0
+        }
+    }
+}

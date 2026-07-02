@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "youtube",
+            "user_id": "UCJ5v_MCY6GNUBTO8-D3XoAg",
+            "username": "WWEFanNation",
+            "url": "https://www.youtube.com/channel/UCJ5v_MCY6GNUBTO8-D3XoAg",
+            "picture": "https://yt3.googleusercontent.com/ytc/AIdro_kRzpOO6EOnWYXSBHEhJft2_uVXk2uIjCWVJSAlAOCUOdgc=s480-c-k-c0x00ffffff-no-rj",
+            "fullname": "WWE",
+            "description": "Official youtube account of WWE. Check out my latest content and posts here! Contact: contact@WWEFanNation.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 337,
+            "avg_likes": 14420,
+            "avg_comments": 759,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 105000000,
+            "engagements": 15179,
+            "engagement_rate": 0.00014456190476190477,
+            "avg_views": 292229
+        }
+    }
+}

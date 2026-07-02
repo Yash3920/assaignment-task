@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "tiktok",
+            "user_id": "6748458643983238149",
+            "username": "bellapoarch",
+            "url": "https://www.tiktok.com/share/user/6748458643983238149",
+            "picture": "https://imgp.sptds.icu/v2?9gRRkBbg4nctjMDXek72QSCMaxxBuDuVcQlJY8X8h9vqTqkZLQyMnqcWX9I4IhQ3KrJXiRxujMSsHUHl4mFsrQ9sg%2BalAq2EdG88JTzBHoOZ8o%2F40zRljnm3HdFDumlq%2BdoCXWi2ojcWxeRIfm7l%2FA%3D%3D",
+            "fullname": "Bella Poarch",
+            "description": "Official tiktok account of Bella Poarch. Check out my latest content and posts here! Contact: contact@bellapoarch.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 336,
+            "avg_likes": 695049,
+            "avg_comments": 36582,
+            "avg_reels_plays": 0,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 94500000,
+            "engagements": 731630,
+            "engagement_rate": 0.007742116402116402,
+            "avg_views": 9769565
+        }
+    }
+}

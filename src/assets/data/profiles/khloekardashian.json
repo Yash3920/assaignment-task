@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "208560325",
+            "username": "khloekardashian",
+            "url": "https://www.instagram.com/khloekardashian/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDZ%2Fuc3eREMYRmlucP5lauWcnjQ0S7KjNP24vgc%2FHnZFMZqNZfgPzhaPS4lBvD9StvOVjQQ%2B48HbS1qHLMXZprWlgNlJUwVYqIiahjW32e%2BqWA%3D%3D",
+            "fullname": "Khloé Kardashian",
+            "description": "Official instagram account of Khloé Kardashian. Check out my latest content and posts here! Contact: contact@khloekardashian.com",
+            "is_verified": true,
+            "is_business": true,
+            "posts_count": 340,
+            "avg_likes": 117282,
+            "avg_comments": 6173,
+            "avg_reels_plays": 987640,
+            "gender": "FEMALE",
+            "age_group": "25-34",
+            "followers": 305952721,
+            "engagements": 123455,
+            "engagement_rate": 0.0004035100573594833,
+            "avg_views": 0
+        }
+    }
+}

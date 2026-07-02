@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "7719696",
+            "username": "arianagrande",
+            "url": "https://www.instagram.com/arianagrande/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDYEJpPTTZOdwDEdj3qpQOUit3I9aeOO7GAWMnzHrelk7H8SloQcp0XfJYhm427melrR0jOsMA6ofEFCoAjoORu%2BgNlJUwVYqIiahjW32e%2BqWA%3D%3D",
+            "fullname": "Ariana Grande",
+            "description": "Official instagram account of Ariana Grande. Check out my latest content and posts here! Contact: contact@arianagrande.com",
+            "is_verified": true,
+            "is_business": false,
+            "posts_count": 241,
+            "avg_likes": 1744725,
+            "avg_comments": 91828,
+            "avg_reels_plays": 14692424,
+            "gender": "FEMALE",
+            "age_group": "25-34",
+            "followers": 376495998,
+            "engagements": 1836553,
+            "engagement_rate": 0.004878014666174486,
+            "avg_views": 0
+        }
+    }
+}

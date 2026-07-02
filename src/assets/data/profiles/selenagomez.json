@@ -1,0 +1,27 @@
+{
+    "cached": true,
+    "data": {
+        "success": true,
+        "user_profile": {
+            "type": "instagram",
+            "user_id": "460563723",
+            "username": "selenagomez",
+            "url": "https://www.instagram.com/selenagomez/",
+            "picture": "https://imgp.sptds.icu/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDZ%2Fuc3eREMYRmlucP5lauWcQzXOTFjHE%2B9wtHRIjJAev5ownCDBc6aBxuq9xEro2BoJzaduW8w1Ea4dCD8iPmR0gNlJUwVYqIiahjW32e%2BqWA%3D%3D",
+            "fullname": "Selena Gomez",
+            "description": "Official instagram account of Selena Gomez. Check out my latest content and posts here! Contact: contact@selenagomez.com",
+            "is_verified": true,
+            "is_business": false,
+            "posts_count": 221,
+            "avg_likes": 2459483,
+            "avg_comments": 129446,
+            "avg_reels_plays": 20711432,
+            "gender": "MALE",
+            "age_group": "25-34",
+            "followers": 423858150,
+            "engagements": 2588929,
+            "engagement_rate": 0.006108008068265291,
+            "avg_views": 0
+        }
+    }
+}
